@@ -1,0 +1,14 @@
+C:\Users\DELL\source\repos\menu_&categorias\bin\Debug\net10.0\menu_&categorias.exe
+C:\Users\DELL\source\repos\menu_&categorias\bin\Debug\net10.0\menu_&categorias.deps.json
+C:\Users\DELL\source\repos\menu_&categorias\bin\Debug\net10.0\menu_&categorias.runtimeconfig.json
+C:\Users\DELL\source\repos\menu_&categorias\bin\Debug\net10.0\menu_&categorias.dll
+C:\Users\DELL\source\repos\menu_&categorias\bin\Debug\net10.0\menu_&categorias.pdb
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.AssemblyInfo.cs
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.dll
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\refint\menu_&categorias.dll
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.pdb
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\menu_&categorias.genruntimeconfig.cache
+C:\Users\DELL\source\repos\menu_&categorias\obj\Debug\net10.0\ref\menu_&categorias.dll
